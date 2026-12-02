@@ -1,0 +1,21 @@
+{
+ "corpus": "pe/ayacucho/acts",
+ "path": "peru/ayacucho/acts",
+ "acts": 189,
+ "future_branch": "futuro",
+ "publisher": "Gobierno Regional de Ayacucho",
+ "name": "Ayacucho",
+ "code": "PE-AYA",
+ "language": "es",
+ "coverage": "189 acts, 189 dated versions from 2007-02-22 to 2026-10-16; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2007-02-22",
+ "record_to": "2026-10-31",
+ "checked_on": "2026-10-31",
+ "record_note": "Publisher: Gobierno Regional de Ayacucho.",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
